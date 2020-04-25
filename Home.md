@@ -1,6 +1,9 @@
 Welcome to the coop wiki!
 
-I created this 'program' to automate my chicken coop.
+I created this 'program' to automate my chicken coop. I learn by doing and by reading other peoples work, so if something looks familiar, it probably is. I try to credit everyone on my sources page but if you think I'm missing something/someone, please let me know.
+
+***
+
 # Current features
 ## Automatic coop door
 Coop door automatically opens at sunrise and closes at sunset or a specified time after sunset, this enables all your hens to make it in time. My hens always come in 10-15 minutes after sunset
