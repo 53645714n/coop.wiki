@@ -1,6 +1,6 @@
 Welcome to the coop wiki!
 
-I created this 'program' to automate my chicken coop. I learn by doing and by reading other peoples work, so if something looks familiar, it probably is. I try to credit everyone on my sources page but if you think I'm missing something/someone, please let me know.
+I created this 'program' to automate my chicken coop. I learn by doing and by reading other peoples work, so if something looks familiar, it probably is. I try to credit everyone on my [sources](https://github.com/53645714n/coop/wiki/Sources) page but if you think I'm missing something/someone, please let me know.
 
 ***
 
